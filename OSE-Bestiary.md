@@ -1,6 +1,6 @@
 ### Amphisbaena
 
-__8’ long giant snakes with a head at each end of their body. Dwell in all but the most extreme climes. Will usually only attack if cornered or surprised.__
+_8’ long giant snakes with a head at each end of their body. Dwell in all but the most extreme climes. Will usually only attack if cornered or surprised._
 
 [[table style=“border: 0px padding:1px; text-align:left”]]
      [[row]]
